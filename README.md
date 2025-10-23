@@ -2,7 +2,7 @@
 
 <ul>
   <li> 📓 Software Engineer student - Ceulp/Ulbra</li>
-  <li> 🤓 Interested in Full Stack</li>
+  <li> 🤓 Full Stack</li>
 </ul>
 
 <br>
