@@ -1,16 +1,11 @@
 <h1>Hi, I'm Nicollas! 👋</h1>
 
 <ul>
-  <li> 📓 Software Engineer student - Ceulp/Ulbra</li>
-  <li> 🤓 Full Stack</li>
+  <li> Software Engineer student - Ceulp/Ulbra</li>
+  <li> Full Stack</li>
 </ul>
 
 <br>
-
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nicollasszr&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicollasszr&layout=compact&theme=tokyonight" />
-</div>
 
 ### 🛠️ Techs & Tools
 
